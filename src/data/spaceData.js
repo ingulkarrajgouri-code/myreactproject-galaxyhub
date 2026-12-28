@@ -72,4 +72,13 @@ export const galleryImages = [
   {title: "Starry Night", category: "Stars", image: starFieldImage},
   {title: "Cosmic Clouds", category: "Nebula", image: cosmicCloudImage},
   {title: "The Universe", category: "Galaxy", image: universeImage}
+  {title: "Saturn", category: "Planet", image: "../../img/2.jpg"},
+  {title: "The Milky Way", category: "Galaxy", image: "../../img/3.jpg"},
+  {title: "Cosmic Nebula", category: "Nebula", image: "../../img/4.jpg"},
+  {title: "Deep Space", category: "Universe", image: "../../img/5.jpg"},
+  {title: "Starry Night", category: "Stars", image: "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900"},
+  {title: "Cosmic Clouds", category: "Nebula", image: "../../img/8.jpg"},
+  {title: "The Universe", category: "Galaxy", image: "../../img/9.jpg"},
+  {title: "The Earth", category: "universe", image: "../../img/10.jpg"},
+  {title: "Multiverse Beauty", category: "space", image: "../../img/11.jpg"}
 ];
